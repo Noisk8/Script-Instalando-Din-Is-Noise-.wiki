@@ -19,7 +19,7 @@ bajamos hasta el final del archivo  y agregamos la linea
 el archivo debe de quedar así 
 
 
-![solucion problema Jack 1](https://archive.org/details/SolucionProblemaJack1)
+![solucion problema Jack 1](https://ia801500.us.archive.org/3/items/SolucionProblemaJack1/solucion%20Problema%20jack%201.png)
 
 En nano se guarda con ctrl o y se sale del edito con ctrl x
 
