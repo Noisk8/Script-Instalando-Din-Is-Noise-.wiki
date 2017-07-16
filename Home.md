@@ -4,7 +4,7 @@ Welcome to the Script-Instalando-Din-Is-Noise- wiki!
 
 ## 1 
 
-![problema jack 1 ](https://archive.org/details/WIkiDinProoblemaJack1)
+![problema jack 1 ](https://ia601503.us.archive.org/12/items/WIkiDinProoblemaJack1/WIki%20Din%20Prooblema%20Jack.png)
 
 ### Una de los Problemas mas frecuentes para arrancar el servidor de jack es la ausencia de la linea ( @audio  - rtprio  99 )  en el archivo limits.conf ubicado en /etc/security 
 
